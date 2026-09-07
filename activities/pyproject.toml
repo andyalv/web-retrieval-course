@@ -1,0 +1,19 @@
+[project]
+name = "web-retrieval-activities"
+version = "0.1.0"
+description = "Small environment for running python scripts and notebooks."
+authors = [
+    {name = "andyalv",email = "candres.alvrez@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel (>=7.3.0,<8.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
