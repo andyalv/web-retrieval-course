@@ -7,9 +7,6 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "ipykernel (>=7.3.0,<8.0.0)",
-    "pandas (>=3.0.5,<4.0.0)",
-    "faker (>=40.38.0,<41.0.0)"
 ]
 
 
@@ -19,3 +16,20 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 package-mode = false
+
+[tool.poetry.group.notebooks]
+optional = true
+
+[dependency-groups]
+notebooks = [
+    "ipykernel (>=7.4.0,<8.0.0)",
+    "ipywidgets (>=8.1.9,<9.0.0)",
+    "pandas (>=3.1.2,<4.0.0)",
+    "markdown-it-py (>=4.3.0,<5.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "faker (>=40.69.0,<41.0.0)",
+    "transformers (>=5.27.0,<6.0.0)",
+    "torch (>=2.15.0,<3.0.0)",
+    "datasets (>=5.2.0,<6.0.0)",
+    "scikit-learn (>=1.10.0,<2.0.0)",
+]
